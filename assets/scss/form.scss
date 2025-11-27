@@ -1,0 +1,51 @@
+.custom-select-container{
+    .custom-select__control{ @apply border border-neutral-300 bg-neutral-100 rounded-lg hover:border-neutral-300; }
+    .custom-select__control--is-focused{ @apply border border-neutral-800 hover:border-neutral-800 shadow-none; }
+    .custom-select__placeholder{ @apply text-neutral-600; }
+    .custom-select__single-value { @apply text-neutral-950; }
+    .custom-select__indicator {@apply text-neutral-600 pr-4;}
+    .custom-select__indicator-separator { @apply hidden; }
+    .custom-select__input-container{ @apply m-0 p-0 text-neutral-950; }
+    .custom-select__value-container { @apply px-4 py-3.5; }
+    .custom-select__menu{@apply mt-1 border border-neutral-200 rounded-lg bg-neutral-50 overflow-hidden z-10;}
+    .custom-select__option { @apply text-neutral-950 px-3 py-1.5 text-sm hover:bg-primary hover:text-neutral-950 cursor-pointer mb-1.5 last:mb-0; }
+    .custom-select__option--is-selected,.custom-select__option--is-focused { @apply bg-primary text-neutral-950; }
+    .custom-select__menu-list{@apply p-0;}
+}
+.detail-select{
+    .custom-select__value-container { @apply px-2 py-2; }
+    .custom-select__single-value { @apply text-sm; }
+    .custom-select__placeholder { @apply text-sm; }
+}
+.student-detail-select{
+    .custom-select__value-container { @apply px-2 py-2; }
+    .custom-select__control{ @apply bg-neutral-50 border-neutral-200; }
+    .custom-select__single-value { @apply text-sm; }
+    .custom-select__placeholder { @apply text-sm; }
+}
+.learning-select{
+     .custom-select__value-container { @apply py-2 px-3; }
+     .custom-select__placeholder,.custom-select__single-value { @apply text-sm; }
+}
+.plan-select{
+    .custom-select__value-container { @apply px-2 py-2; }
+    .custom-select__single-value { @apply text-xs; }
+    .custom-select__placeholder { @apply text-xs; }
+}
+
+.table-common{
+    thead{
+        @apply border-b border-neutral-200;
+        th{
+            @apply bg-neutral-50 text-white font-medium text-sm p-4 text-left;
+        }
+    }
+    tbody{
+        tr{
+            @apply border-b border-neutral-200 last:border-0;
+            td{
+                @apply text-neutral-950 text-sm font-medium py-3 px-4 align-top;
+            }
+        }
+    }
+}

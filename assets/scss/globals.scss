@@ -1,0 +1,69 @@
+@use './form.scss';
+// Tailwind directives
+// Slick CSS imports
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import 'slick-carousel/slick/slick.css';
+@import 'slick-carousel/slick/slick-theme.css';
+
+body { @apply overflow-x-hidden; font-family: 'Spartan'; }
+input::-webkit-outer-spin-button, input::-webkit-inner-spin-button { -webkit-appearance: none; }
+::-webkit-scrollbar { @apply hidden; }
+.container { @apply mx-auto px-3; }
+.slick-arrow{ 
+    background: #EBEAEA!important;
+    @apply w-7 h-10 mxs:w-5 mxs:h-8 before:content-none after:content-none z-10 top-2/4 -translate-y-2/4 rounded-full; 
+}
+.slick-arrow::before{
+    content: ''; background: url('../images/icon/next-arrow.svg')!important; background-size: cover; background-repeat: no-repeat;
+    @apply absolute top-2/4 left-2/4 -translate-y-2/4 -translate-x-2/4 w-4 h-4; 
+}
+.slick-prev{ @apply rotate-180 left-3; }
+.slick-next{ @apply right-3; }
+.slider-featured .slick-list{
+    @apply -mx-3 mxs:-mx-2;
+}
+.slider-featured .slick-arrow,.slider-teachers .slick-arrow{
+ @apply opacity-0 transition-all
+}
+.slider-featured:hover .slick-arrow,.slider-teachers:hover .slick-arrow{
+ @apply opacity-100
+}
+.slider-teachers .slick-list{
+    @apply -mx-1 mxs:-mx-1.5;
+}
+.slider-continue .slick-list{
+    @apply -mx-3 mxs:-mx-2;
+}
+.form-group { display: block; margin-bottom: 15px; }
+.form-group input { padding: 0; height: initial; width: initial; margin-bottom: 0; display: none; cursor: pointer; }
+.form-group label { position: relative; cursor: pointer; }
+.form-group label:before { content: ''; -webkit-appearance: none; background-color: transparent; border: 2px solid #4F4A4A; padding: 7px; display: inline-block; position: relative; vertical-align: middle; cursor: pointer; margin-right: 8px; border-radius: 2px; }
+.form-group input:checked+label::before { background: #E92A2A; border-color: #E92A2A; }
+.form-group input:checked+label:after { content: ''; display: block; position: absolute; top: 0px; left: 6px; width: 6px; height: 12px; border: solid #FFF; border-width: 0 2px 2px 0; transform: rotate(45deg); }
+
+input[type="radio"] + label span {
+    transition: background .2s,
+      transform .2s;
+}
+
+// input[type="radio"] + label span:hover,
+// input[type="radio"] + label:hover span{
+//   transform: scale(1.2);
+// } 
+
+input[type="radio"]:checked + label span {
+  background-color: #E92A2A; //bg-blue
+  box-shadow: 0px 0px 0px 4px #1A1919 inset;
+  border-color: #E92A2A;
+}
+
+input[type="radio"]:checked + label{
+   color: #3490DC; //text-blue
+}
+
+.slick-track{
+    @apply ml-0 mr-0
+}
